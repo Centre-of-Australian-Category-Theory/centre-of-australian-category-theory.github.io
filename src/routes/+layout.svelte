@@ -5,12 +5,13 @@
  import { base } from '$app/paths';
 
  const sections = [
-   { label: 'About', href: `${base}/` },
-   { label: 'Seminar', href: `${base}/seminar` },
+   { label: 'About', route: '/' },
+   { label: 'Seminar', route: '/seminar' },
  ];
 
- let path;
- $: path = $page.url.pathname;
+ // route.id, unlike the URL, is unaffected by the relative base of prerendered pages
+ let routeId;
+ $: routeId = $page.route.id;
 </script>
 
 <svelte:head>
@@ -22,8 +23,8 @@
     <h1 class="text-3xl text-center font-semibold text-red mt-3 mb-5 text-balance">Centre of Australian Category Theory</h1>
     <nav class="flex w-full text-center gap-0.5">
       {#each sections as section}
-        <a class="flex-1 py-2 {path === section.href || path.startsWith(section.href + '/') ? 'bg-sand font-medium' : 'bg-sand-light'}"
-           href={section.href}>{section.label}</a>
+        <a class="flex-1 py-2 {routeId === section.route || routeId.startsWith(section.route + '/') ? 'bg-sand font-medium' : 'bg-sand-light'}"
+           href="{base}{section.route}">{section.label}</a>
       {/each}
     </nav>
     <slot />
