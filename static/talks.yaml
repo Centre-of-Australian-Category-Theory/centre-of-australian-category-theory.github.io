@@ -13098,3 +13098,33 @@
   date: 2026-11-04T15:00:00.000+10
   abstract: |-
     In Hasegawa's paper “On Traced Monoidal Closed Categories”, he showed that a traced monoidal category was closed if and only if the canonical functor into the its INT construction has a right adjoint. As a consequence, every traced monoidal closed category is a reflexive subcategory of a compact closed category. As such, for a traced monoidal closed category, there is an idempotent comonad on its INT construction. Hasegawa pondered an open question of if there was a possible adjunction between traced monoidal closed categories and compact closed categories with a suitable notion of idempotent comonad. In this talk, I will review the main results of Hasegawa's paper and answer his open question (hopefully correctly!).
+- id: 1939
+  title: An Explicit Construction of the Tangent Bundle for the (Co)Algebras of a Differential Category
+  speaker: JS Lemay
+  date: 2026-11-11T14:00:00.000+10
+  abstract: |-
+    We know that the Eilenberg-Moore category of a differential modality is a tangent category where the tangent bundle is given by a dual numbers construction. Under mild colimit assumption, the left adjoint of this tangent bundle endofunctor exists and makes the opposite category of the Eilenberg-Moore category into a tangent category too. In this talk, I will give an explicit description of the tangent bundle in the opposite category, making use of derivations relative to a differential modality. I will also briefly discuss the vector fields and differential bundles in the (opposite category) of the Eilenberg-Moore category.
+- id: 1940
+  title: Complete Compact Closed Categories Collapse
+  speaker: Alexander Campbell
+  date: 2026-11-11T15:00:00.000+10
+  abstract: |-
+    We answer in the negative a question raised during last week's seminar: there are no nontrivial cocomplete compact closed categories.
+- id: 1941
+  title: Geography vs. Identity
+  speaker: Dror Bar-Natan
+  date: 2026-11-25T14:00:00.000+10
+  abstract: |-
+    When you describe one manifold embedded in another (e.g., when you talk about knots) you can do it from the perspective of the ambient manifold or from the perspective of the embedded manifold. For reason I will explain in my talk, the former is "geography" and the latter is "identity". After making the distinction, I will say that almost all appearances of category theory within low dimensional topology are within the "geography" perspective. But then I will tell a few stories from the "identity" perspective, in which some generalized algebraic structures appear, but they are not, generally speaking, categories. So in some sense my talk will be, "here is category theory; I'm talking about something else".
+
+    More details on Dror's talk are available at his website: https://www.math.toronto.edu/~drorbn/Talks/Macquarie-261125/
+- id: 1942
+  title: Moduli stacks of dg-categories
+  speaker: Chloé Dubas
+  date: 2026-11-25T15:00:00.000+10
+  abstract: |-
+    One of the main classical problems in algebraic geometry is the study of moduli spaces, that is to say spaces parametrizing objects of a certain kind. In this talk we will see how to study the moduli spaces of differential graded categories (dg-categories). These appear in many places in geometry and topology, and it is interesting to have a geometric approach to studying the dg-categories that can occur. One difficulty is that the space is most appropriately viewed as an infinity-stack, which is to say that it can have a significant homotopical structure even at single points, corresponding to the automorphism space of a dg-category.
+
+    In order to deal with this question, one main approach is to try to construct charts formed by schemes. This should lead to giving the moduli space a structure of higher Artin stack. This program has been carried out in high generality but also at a high level of abstraction, by Toën-Vaquié, Pridham and others, for the moduli of perfect complexes over a scheme. In his thesis, Benzeghli gave a novel approach to the construction of the chart for the variety of complexes, using the classical Buchsbaum-Eisenbud scheme parametrizing differentials for framed complexes. Benzeghli proved the formal smoothness of the map from this scheme to the stack of perfect complexes.
+
+    In this talk, we will see how to extend Benzeghli's methods to the case of dg-categories, by first constructing a parameter scheme that would be the analogue of the Buchsbaum-Eisenbud scheme, and then showing the formal smoothness of the map from here to the moduli stack.
