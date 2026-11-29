@@ -6,7 +6,7 @@
 <div class="bg-sand-light px-2.5 py-2 -mt-1">
   <h2><span class="font-bold text-red">{data.title}</span> {#if data.part}<span class="font-medium text-deep-red">({data.part}/{data.totalParts})</span>{/if}</h2>
   <div>
-    <a class="hover:text-red" href="{base}/speakers/{encodeURIComponent(String(data.speaker))}">{data.speaker}</a><span class="mx-1" />·<span class="mx-1" />{data.humanDate}
+    <a class="hover:text-red" href="{base}/seminar/speakers/{encodeURIComponent(String(data.speaker))}">{data.speaker}</a><span class="mx-1" />·<span class="mx-1" />{data.humanDate}
   </div>
 </div>
 

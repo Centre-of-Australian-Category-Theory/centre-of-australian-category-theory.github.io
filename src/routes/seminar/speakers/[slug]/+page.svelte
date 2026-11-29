@@ -23,7 +23,7 @@
                 {talk.title}
               {/if}
               {#if talk.abstract}
-                <a class="text-deep-red hover:text-red" href="{base}/talks/{talk.id}">(abs)</a>
+                <a class="text-deep-red hover:text-red" href="{base}/seminar/talks/{talk.id}">(abs)</a>
               {/if}
             </div>
           </li>

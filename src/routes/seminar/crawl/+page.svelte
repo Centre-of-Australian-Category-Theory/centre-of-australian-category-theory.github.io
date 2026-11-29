@@ -4,5 +4,5 @@
 </script>
 
 {#each data.ids as id}
-  <a href="{base}/talks/{id}">Link</a>
+  <a href="{base}/seminar/talks/{id}">Link</a>
 {/each}

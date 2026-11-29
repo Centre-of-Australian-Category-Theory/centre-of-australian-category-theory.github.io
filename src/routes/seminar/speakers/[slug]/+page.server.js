@@ -2,7 +2,7 @@ import fs from 'fs';
 import yaml from 'js-yaml';
 
 function humanizeDate(date) {
-  const month = ['January', 'Feburary', 'March', 'April',
+  const month = ['January', 'February', 'March', 'April',
                  'May', 'June', 'July', 'August',
                  'September', 'October', 'November', 'December'];
   
