@@ -6,7 +6,7 @@ import { base } from '$app/paths';
   <p>
     The Centre of Australian Category Theory (CoACT) is a research
     group at Macquarie University, Sydney. We work at the forefront of
-    category theory, studying it both in its own right, and for its applications in other parts fo
+    category theory, studying it both in its own right, and for its applications in other parts of
     mathematics, in physics and in computer science.
   </p>
   <p>
@@ -25,7 +25,7 @@ import { base } from '$app/paths';
     fellows, research students and a steady stream of visitors. A focal point of the group's activities is the
     
     weekly <a class="hover:text-red text-deep-red" href="{base}/seminar">Australian Category Seminar</a>, which 
-    has run continuously since 1996.
+    has run continuously since 1970.
   </p>
 </div>
 
