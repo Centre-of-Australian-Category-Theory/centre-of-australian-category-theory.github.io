@@ -1,7 +1,3 @@
-# The page sorts current members by surname, and alumni by start date, newest first.
-# An alum's entries (a PhD, then a fellowship, say) make one row, listing as one span
-# those entries whose years overlap or run on; current members are not listed as alumni.
-# Alumni dates are YYYY or YYYY-MM; the page shows only the year.
 current:
   - name: Steve Lack
     title: Professor and Director
@@ -27,8 +23,10 @@ current:
   - name: Eli Hazel
     title: PhD student
   - name: Ruben Zilibowitz
+    url: https://www.rubenz.net/
     title: PhD student
   - name: Shay Tobin
+    url: https://shaysmathsandart.com/
     title: PhD student
   - name: Declan Zammit
     title: Masters student
@@ -179,6 +177,7 @@ alumni:
     thesis: Structures in two dimensional category theory and applications to polynomial functors
     supervisors: [Richard Garner, Ross Street]
   - name: Yuki Maehara
+    url: https://yukimaehara.github.io/
     start: 2017-09  # mail
     end: 2020-09
     degrees: [PhD]
@@ -191,12 +190,14 @@ alumni:
     thesis: Cofinal morphisms of polynomial monads and applications
     supervisors: [Michael Batanin, Steve Lack]
   - name: Bryce Clarke
+    url: https://bryceclarke.github.io/
     start: 2018-08  # mail
     end: 2022-06
     degrees: [PhD]
     thesis: The double category of lenses
     supervisors: [Michael Johnson]
   - name: Giacomo Tendas
+    url: https://gtendas.github.io/
     start: 2019-12  # mail
     end: 2022-10
     degrees: [Masters, PhD]
@@ -209,6 +210,7 @@ alumni:
     thesis: Actions, Enrichments and Universal Enrichments
     supervisors: [Richard Garner]
   - name: Paula Verdugo
+    url: https://paula-verdugo.github.io/
     start: 2018-10  # mail
     end: 2023-10
     degrees: [PhD]
@@ -256,7 +258,8 @@ alumni:
   - name: Joel Couchman
     start: 2016-10  # mail
     end: 2022-02    # mail
-    degrees: [Masters]
+    role: PhD student
+    note: Did not complete
   - name: Matt di Meglio
     start: 2021-03  # mail
     end: 2021-11    # mail
@@ -381,6 +384,7 @@ alumni:
 
   # Research fellows' dates are those of their first and last mail from an MQ address.
   - name: Ignacio Lopez Franco
+    url: https://ignaciolopez.notion.site
     start: 2012-08
     end: 2014-01
     role: Research Fellow
@@ -398,18 +402,22 @@ alumni:
     end: 2019-06
     role: Research Fellow
   - name: Sophie Raynor
+    url: https://portfolio.jcu.edu.au/researchers/sophie.raynor
     start: 2019-01
     end: 2021-12
     role: Research Fellow
   - name: Paul Lessard
+    url: https://sites.google.com/view/paul-roy-lessard/
     start: 2020-01
     end: 2021-08
     role: Research Fellow
   - name: Giulian Wiggins
+    url: https://giulianwiggins.github.io/
     start: 2022-11
     end: 2023-04
     role: Research Fellow
   - name: Soichiro Fujii
+    url: https://sites.google.com/view/soichirofujii/
     start: 2023-02
     end: 2024-08
     role: Research Fellow
