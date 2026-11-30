@@ -6,6 +6,7 @@
 
  const sections = [
    { label: 'About', route: '/' },
+   { label: 'People', route: '/people' },
    { label: 'Projects', route: '/projects' },
    { label: 'Seminar', route: '/seminar' },
  ];

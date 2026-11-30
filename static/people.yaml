@@ -1,0 +1,413 @@
+# The page sorts current members by surname, and alumni by start date, newest first.
+# An alum's entries (a PhD, then a fellowship, say) make one row, listing as one span
+# those entries whose years overlap or run on; current members are not listed as alumni.
+# Alumni dates are YYYY or YYYY-MM; the page shows only the year.
+current:
+  - name: Steve Lack
+    title: Professor and Director
+    url: https://researchers.mq.edu.au/en/persons/steve-lack/
+  - name: Richard Garner
+    title: Associate Professor
+    url: https://researchers.mq.edu.au/en/persons/richard-garner/
+  - name: JS Lemay
+    title: Senior Lecturer
+    url: https://sites.google.com/view/jspl-personal-webpage/
+  - name: Bregje Pauwels
+    title: Lecturer
+    url: https://researchers.mq.edu.au/en/persons/bregje-pauwels/
+  - name: Marcello Lanfranchi
+    title: Research Fellow
+    url: https://marcellolanfranchi.com/
+  - name: Alexander Campbell
+    title: Researcher-at-large
+  - name: Isaac Bankier
+    title: PhD student
+  - name: Charlotte Clarke
+    title: PhD student
+  - name: Eli Hazel
+    title: PhD student
+  - name: Ruben Zilibowitz
+    title: PhD student
+  - name: Shay Tobin
+    title: PhD student
+  - name: Declan Zammit
+    title: Masters student
+  - name: John Power
+    title: Honorary Professor
+  - name: Ross Street
+    title: Emeritus Professor
+    url: https://ross-street.github.io/
+  - name: Michael Johnson
+    title: Emeritus Professor
+    url: https://researchers.mq.edu.au/en/persons/michael-johnson/
+  - name: Dominic Verity
+    title: Emeritus Professor
+    url: https://dom-verity.github.io/
+
+alumni:
+  - name: Mei Chee Shum
+    start: 1987
+    end: 1989-11
+    degrees: [PhD]
+    thesis: Tortile Tensor Categories
+    supervisors: [Ross Street]
+  - name: Paddy McCrudden
+    start: 1997
+    end: 1999-02
+    degrees: [PhD]
+    thesis: Categories of Representations of Balanced Coalgebroids
+    supervisors: [Ross Street]
+  - name: Mark Weber
+    start: 1998
+    end: 2001-05
+    degrees: [PhD]
+    thesis: Symmetric Operads for Globular Sets
+    supervisors: [Ross Street]
+  - name: Elango Panchadcharam
+    start: 2005
+    end: 2007-04
+    degrees: [PhD]
+    thesis: Categories of Mackey Functors
+    supervisors: [Ross Street]
+  - name: Craig Pastro
+    start: 2004
+    end: 2008-06
+    degrees: [PhD]
+    thesis: Hopf algebras and related structures in a categorical environment
+    supervisors: [Ross Street]
+  - name: Dimitri Chikhladze
+    start: 2008
+    end: 2010-09
+    degrees: [PhD]
+    thesis: Elements of enriched and quantum category theory
+    supervisors: [Ross Street]
+  - name: John Bourke
+    start: 2009
+    end: 2011-01
+    degrees: [PhD]
+    thesis: Codescent objects in two-dimensional universal algebra
+    supervisors: [Steve Lack]
+  - name: Micah McCurdy
+    start: 2007-03  # mail
+    end: 2011-07
+    degrees: [PhD]
+    thesis: Cyclic Star-autonomous Categories and the Tannaka Adjunction via Graphical Methods
+    supervisors: [Dominic Verity]
+  - name: David Oury
+    start: 2008
+    end: 2011-10
+    degrees: [PhD]
+    thesis: Duality for Joyal's category Θ and homotopy concepts for Θ₂-sets
+    supervisors: [Ross Street, Dominic Verity]
+  - name: Tom Booker
+    start: 2008
+    end: 2012-04
+    degrees: [PhD]
+    thesis: Structures in and on monoidal categories with a view towards Tannaka duality
+    supervisors: [Ross Street]
+  - name: Camell Kachour
+    start: 2011-09  # mail
+    end: 2013-11
+    degrees: [PhD]
+    thesis: Aspects of Globular Higher Category Theory
+    supervisors: [Michael Batanin, Ross Street]
+  - name: Mitchell Buckley
+    start: 2011-04  # mail
+    end: 2015-08
+    degrees: [PhD]
+    thesis: "Three studies in higher category theory: fibrations, skew monoidal structures and excision of extremals"
+    supervisors: [Dominic Verity, Richard Garner, Ross Street]
+  - name: Matthew Burke
+    start: 2012
+    end: 2015-10
+    degrees: [PhD]
+    thesis: Synthetic Lie theory
+    supervisors: [Richard Garner, Dominic Verity]
+  - name: Remy Tuyeras
+    start: 2012-04  # mail
+    end: 2016-02
+    degrees: [PhD]
+    thesis: Sketches in higher category theory
+    supervisors: [Michael Batanin, Steve Lack]
+  - name: Alexander Campbell
+    start: 2013-11  # mail
+    end: 2016-10
+    degrees: [PhD]
+    thesis: A higher categorical approach to Giraud's non-abelian cohomology
+    supervisors: [Ross Street]
+  - name: Poon Leung
+    start: 2011-08  # mail
+    end: 2017-07
+    degrees: [PhD]
+    thesis: Tangent bundles, monoidal theories, and Weil algebras
+    supervisors: [Steve Lack, Richard Garner]
+  - name: Ramon Abud Alcalá
+    start: 2013-11  # mail
+    end: 2017-11
+    degrees: [PhD]
+    thesis: Oplax actions and enriched icons with applications to coalgebroids and quantum categories
+    supervisors: [Steve Lack, Ross Street]
+  - name: Christopher Nguyen
+    start: 2012-08  # mail
+    end: 2018-03
+    degrees: [PhD]
+    thesis: Parity structure on associahedra and other polytopes
+    supervisors: [Steve Lack, Ross Street]
+  - name: Branko Nikolić
+    start: 2015-07  # mail
+    end: 2018-05
+    degrees: [PhD]
+    thesis: Morphisms of 2-dimensional structures with applications
+    supervisors: [Ross Street]
+  - name: Edoardo Lanari
+    start: 2015
+    end: 2019-01
+    degrees: [PhD]
+    thesis: Homotopy theory of Grothendieck ∞-groupoids and ∞-categories
+    supervisors: [Richard Garner, Dominic Verity]
+  - name: Daniel Lin
+    start: 2015
+    end: 2019-03
+    degrees: [Masters, PhD]
+    thesis: Restriction presheaves and restriction colimits
+    supervisors: [Richard Garner, Steve Lack]
+  - name: Charles Walker
+    start: 2015
+    end: 2019-03
+    degrees: [Masters, PhD]
+    thesis: Structures in two dimensional category theory and applications to polynomial functors
+    supervisors: [Richard Garner, Ross Street]
+  - name: Yuki Maehara
+    start: 2017-09  # mail
+    end: 2020-09
+    degrees: [PhD]
+    thesis: The Gray tensor product for 2-quasi-categories
+    supervisors: [Dominic Verity, Ross Street]
+  - name: Florian de Leger
+    start: 2017-04  # mail
+    end: 2021-05
+    degrees: [PhD]
+    thesis: Cofinal morphisms of polynomial monads and applications
+    supervisors: [Michael Batanin, Steve Lack]
+  - name: Bryce Clarke
+    start: 2018-08  # mail
+    end: 2022-06
+    degrees: [PhD]
+    thesis: The double category of lenses
+    supervisors: [Michael Johnson]
+  - name: Giacomo Tendas
+    start: 2019-12  # mail
+    end: 2022-10
+    degrees: [Masters, PhD]
+    thesis: Topics in the theory of enriched accessible categories
+    supervisors: [Steve Lack]
+  - name: Hyeon Tai Jung
+    start: 2019
+    end: 2023-06
+    degrees: [PhD]
+    thesis: Actions, Enrichments and Universal Enrichments
+    supervisors: [Richard Garner]
+  - name: Paula Verdugo
+    start: 2018-10  # mail
+    end: 2023-10
+    degrees: [PhD]
+  - name: Adrian Miranda
+    start: 2016-08  # mail
+    end: 2024-04
+    degrees: [Masters, PhD]
+    thesis: Topics in low dimensional higher category theory
+    supervisors: [Steve Lack]
+  - name: Jason Brown
+    start: 2019
+    end: 2024-07
+    degrees: [PhD]
+    thesis: 2-Categorical Fam Constructions
+    supervisors: [Richard Garner]
+  - name: Nicola di Vittorio
+    start: 2020-03  # mail
+    end: 2024-11
+    degrees: [Masters, PhD]
+    thesis: Higher derivators as a foundation for ∞-category theory
+    supervisors: [Dominic Verity]
+  - name: Jasmine Edington-Cheater
+    start: 2019
+    end: 2025
+    degrees: [Masters]
+  - name: James Dolan
+    start: 2015
+    end: 2017
+    role: PhD student
+    note: Did not complete
+  - name: Hardy Hulley
+    start: 2015
+    end: 2023
+    role: PhD student (part-time)
+    note: Did not complete
+  - name: Ori Livson
+    start: 2015-09  # mail
+    end: 2017-11    # mail
+    degrees: [PhD]
+    supervisors: [Michael Johnson]
+  - name: Jim Andrianopoulos
+    start: 2013-04  # mail
+    end: 2015-08
+    degrees: [Masters]
+  - name: Joel Couchman
+    start: 2016-10  # mail
+    end: 2022-02    # mail
+    degrees: [Masters]
+  - name: Matt di Meglio
+    start: 2021-03  # mail
+    end: 2021-11    # mail
+    degrees: [Masters]
+  - name: Joel Richardson
+    start: 2024-12  # mail
+    end: 2026
+    degrees: [Masters]
+
+  # The Sydney group before CoACT's founding in 1999, and its students and visitors.
+  - name: Max Kelly
+    start: 1965
+    end: 2007
+    role: Professor, University of Sydney
+    note: Founded the Australian Category Seminar with Bob Walters and Ross Street in the early 1970s; died 2007
+  - name: Bob Walters
+    start: 1970
+    end: 1999
+    role: University of Sydney
+    note: Founded the Australian Category Seminar with Max Kelly and Ross Street in the early 1970s; later moved to Italy; died January 2015
+  - name: Gregory Bird
+    start: 1982
+    end: 1984
+    degrees: [PhD]
+    supervisors: [Max Kelly, Ross Street]
+    note: University of Sydney
+  - name: Robert Blackwell
+    start: 1974
+    end: 1976
+    degrees: [PhD]
+    supervisors: [Max Kelly]
+    note: University of Sydney
+  - name: Geun Bin Im
+    start: 1983
+    end: 1984
+    role: Visitor
+
+  # Research fellows to 2015, from the centre's own records. Where a date was
+  # missing, it is that of the fellow's first or last mail from an MQ address.
+  - name: Brian Day
+    start: 1981
+    end: 2012
+    role: Research Fellow
+    note: Part-time since 1981; Honorary Associate
+  - name: Iain Aitchison
+    start: 1986
+    end: 1987-06
+    role: Research Fellow
+    note: Became Lecturer at Melbourne
+  - name: Ross Moore
+    start: 1987-07
+    end: 1988
+    role: Research Fellow
+    note: Became Lecturer at Macquarie
+  - name: Robin Cockett
+    start: 1989-12
+    end: 1991-06
+    role: Research Fellow
+    note: Moved to Calgary
+  - name: Dominic Verity
+    start: 1992-05
+    end: 1995-01
+    role: Research Fellow
+    note: Then Bain Bank, HSBC James Capel, Trudeau & Associates, Categorical Solutions; later Macquarie Computing Department
+  - name: Hu Hung Bui
+    start: 1993-09
+    end: 1996-12
+    role: Research Fellow
+  - name: Todd Trimble
+    start: 1993-12
+    end: 1995-12
+    role: Research Fellow
+  - name: Margaret McIntyre
+    start: 1995-09
+    end: 1997-12
+    role: Research Fellow
+    note: Later University of Ghana
+  - name: Sjoerd Crans
+    start: 1996-01
+    end: 1998-09
+    role: Research Fellow
+    note: Then McGill University
+  - name: Michael Batanin
+    start: 1996-02
+    end: 2020-07
+    role: Research Fellow
+    note: Scott Russell Johnson Memorial Fellow from Feb 2000
+  - name: Paddy McCrudden
+    start: 2000-02
+    end: 2001-01
+    role: Macquarie University Research Fellow
+    note: Then Barclays Global
+  - name: William Joyce
+    start: 2000-03
+    end: 2001-02
+    role: Research Fellow
+  - name: Robbie Gates
+    start: 2000-07
+    end: 2000-12
+    role: ARC Research Fellow
+    note: Then Bullant
+  - name: Alexei Davydov
+    start: 2000-10
+    end: 2009-12
+    role: Research Fellow
+  - name: Thorsten Palm
+    start: 2004-08
+    end: 2006-08
+    role: Scott Russell Johnson Memorial Fellow
+  - name: Simona Paoli
+    start: 2005-07
+    end: 2007-08
+    role: ARC Australian Postdoctoral Fellow
+  - name: Mark Weber
+    start: 2010-08
+    end: 2016-10
+    role: Research Fellow
+  - name: Mitchell Buckley
+    start: 2015-07
+    end: 2015-09
+    role: Research Fellow
+
+  # Research fellows' dates are those of their first and last mail from an MQ address.
+  - name: Ignacio Lopez Franco
+    start: 2012-08
+    end: 2014-01
+    role: Research Fellow
+  - name: John Bourke
+    start: 2016-09
+    end: 2018-01
+    role: Research Fellow
+  - name: Philip Hackney
+    start: 2017-01
+    end: 2018-07
+    role: Research Fellow
+  - name: Alexander Campbell
+    start: 2017-05
+    end: 2019-06
+    role: Research Fellow
+  - name: Sophie Raynor
+    start: 2019-01
+    end: 2021-12
+    role: Research Fellow
+  - name: Paul Lessard
+    start: 2020-01
+    end: 2021-08
+    role: Research Fellow
+  - name: Giulian Wiggins
+    start: 2022-11
+    end: 2023-04
+    role: Research Fellow
+  - name: Soichiro Fujii
+    start: 2023-02
+    end: 2024-08
+    role: Research Fellow
