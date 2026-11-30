@@ -1,0 +1,41 @@
+# A project is listed as current until the end of its final year.
+- title: Categorical Foundations of Forward Differentiation and Reverse Differentiation
+  investigators: [JS Lemay]
+  scheme: US Air Force Office of Scientific Research
+  grant: FA9550-24-1-0008
+  start: 2023
+  end: 2028
+  summary: |-
+    The theory of differential categories uses category theory to study the foundations of differential calculus in settings from commutative algebra, differential geometry and other areas of pure mathematics, and has recently gained interest in theoretical computer science through its applications to differentiable programming and machine learning. This project aims to expand the theory of both forward and reverse differential categories: answering open questions such as completing the map of differential categories and constructing cofree reverse differential categories, and pushing the field in new directions such as reverse differential geometry and fixed point operators. Its practical aim is to use reverse differential categories as foundations for automatic differentiation, and to build new models of machine learning on smooth manifolds using reverse tangent categories.
+- title: New Foundations for Algebraic Geometry
+  investigators: [JS Lemay]
+  scheme: ARC Discovery Early Career Researcher Award
+  grant: DE230100303
+  start: 2023
+  end: 2026
+  summary: |-
+    This project aims to provide new mathematical foundations for algebraic geometry using a modern foundational theory of differential calculus. This will provide a unifying theory of the various generalised models of algebraic geometry, which previously may have seemed foundationally disconnected. The project will also generate new knowledge on the connection between algebraic geometry and differential geometry, and provide the tools to develop novel applications of algebraic geometry, including in computer science.
+- title: Working synthetically in higher categorical structures
+  investigators: [Steve Lack, Dominic Verity, Richard Garner, Ross Street]
+  scheme: ARC Discovery Project
+  grant: DP190102432
+  start: 2019
+  end: 2021
+  summary: |-
+    This project aims to develop tools for synthetic reasoning in the mathematical discipline of higher category theory. Since its introduction in Euclidean geometry, synthetic reasoning has repeatedly revolutionised mathematics. The project expects to bring these benefits to important new structures such as (infinity,2)-categories and monoidal bicategories, as well as building the expanding circle of applications of these structures, in areas as diverse as algebraic topology and geometry, quantum physics, and computer science.
+- title: "Enriched categories: new applications in geometry and logic"
+  investigators: [Richard Garner]
+  scheme: ARC Future Fellowship
+  grant: FT160100393
+  start: 2017
+  end: 2021
+  summary: |-
+    The project aims to develop new applications of enriched categories to fields as diverse as algebraic and differential geometry and theoretical computer science. Enriched categories, introduced in Australia in the 1960s, underlie major mathematical results such as the revolutionary work of Grothendieck in algebraic geometry. Newly emerging scientific areas like higher differential geometry and homotopy type theory have an urgent need for the formalism of enriched categories to be made applicable to them.
+- title: "Monoidal categories and beyond: new contexts and new applications"
+  investigators: [Ross Street, Dominic Verity, Steve Lack, Richard Garner]
+  scheme: ARC Discovery Project
+  grant: DP160101519
+  start: 2016
+  end: 2018
+  summary: |-
+    The project aims to develop a theory of generalised monoidal structures with applications to fields as diverse as combinatorics, representation theory, algebraic geometry, topology, theoretical physics and computer science. Monoidal categories are a mathematical formalism for systems with operations of parallel and serial composition, such as the Hilbert space model of quantum mechanics; recent developments in topology and quantum algebra have led to more general notions of monoidal category, and further progress requires a comprehensive theory of such structures.
