@@ -82,6 +82,7 @@ alumni:
     thesis: Elements of enriched and quantum category theory
     supervisors: [Ross Street]
   - name: John Bourke
+    url: https://www.muni.cz/en/people/115440-john-denis-bourke
     start: 2009
     end: 2011-01
     degrees: [PhD]
@@ -136,7 +137,7 @@ alumni:
     thesis: A higher categorical approach to Giraud's non-abelian cohomology
     supervisors: [Ross Street]
   - name: Poon Leung
-    start: 2011-08  # mail
+    start: 2013-01
     end: 2017-07
     degrees: [PhD]
     thesis: Tangent bundles, monoidal theories, and Weil algebras
@@ -388,6 +389,7 @@ alumni:
     end: 2018-01
     role: Research Fellow
   - name: Philip Hackney
+    url: https://math.louisiana.edu/node/293
     start: 2017-01
     end: 2018-07
     role: Research Fellow

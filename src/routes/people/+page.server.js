@@ -38,14 +38,17 @@ function spans(periods) {
 function alumniRows(periods, currentNames) {
   const periodsByName = new Map();
   for (const period of periods.filter(period => !currentNames.has(period.name))) {
-    const dates = { start: dateKey(period.start), end: dateKey(period.end) };
-    periodsByName.set(period.name, [...(periodsByName.get(period.name) ?? []), dates]);
+    periodsByName.set(period.name, [...(periodsByName.get(period.name) ?? []), period]);
   }
 
   return [...periodsByName]
-    .map(([name, own]) => ({ name, spans: spans(own) }))
+    .map(([name, own]) => ({
+      name,
+      url: own.find(period => period.url)?.url,
+      spans: spans(own.map(period => ({ start: dateKey(period.start), end: dateKey(period.end) }))),
+    }))
     .toSorted((a, b) => b.spans[0].start.localeCompare(a.spans[0].start))
-    .map(row => ({ name: row.name, years: row.spans.map(years).join(', ') }));
+    .map(row => ({ name: row.name, url: row.url, years: row.spans.map(years).join(', ') }));
 }
 
 export async function load() {
