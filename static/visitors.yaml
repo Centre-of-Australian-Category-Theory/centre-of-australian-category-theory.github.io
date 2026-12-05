@@ -1,0 +1,635 @@
+# One entry per visit. Dates are YYYY or YYYY-MM; a full date would load as a Date, not a string.
+# Sources: Street's CoACT personnel page (1996–2000), CoACT reports for 2001 and 2002,
+# the Macquarie CoACT page's "Recent visitors" (2007–2018), and Richard's and JS's mail (2022 on).
+# Nothing yet for 2003–2006, and 2019–2021 only from Richard's memory.
+
+- name: Geun Bin Im  # from the alumni list in people.yaml
+  start: 1983
+  end: 1984
+- name: André Joyal
+  affiliation: Université du Québec à Montréal, Canada
+  start: 1996-03
+  end: 1996-03
+- name: Peter Johnstone
+  affiliation: University of Cambridge, UK
+  start: 1996-03
+  end: 1996-04
+- name: Ronnie Brown
+  affiliation: University of Wales, Bangor, UK
+  start: 1996-04
+  end: 1996-04
+- name: Rod Burstall
+  affiliation: University of Edinburgh, UK
+  start: 1996-05
+  end: 1996-05
+- name: Steve Bloom
+  affiliation: Stevens Institute of Technology, Hoboken, USA
+  start: 1996-05
+  end: 1996-05
+- name: Nicoletta Sabadini
+  affiliation: University of Milan, Italy
+  start: 1996-06
+  end: 1996-06
+- name: P.S. Subramanian
+  affiliation: Tata Institute, Mumbai, India
+  start: 1996-11
+  end: 1996-12
+- name: Clemens Berger
+  affiliation: Université de Nice-Sophia Antipolis, France
+  start: 1997-02
+  end: 1997-04
+- name: Jiří Adámek
+  affiliation: Technical University of Braunschweig, Germany
+  start: 1997-03
+  end: 1997-03
+- name: Dieter Pumplün
+  affiliation: Fernuniversität Hagen, Germany
+  start: 1997-03
+  end: 1997-04
+- name: René Lavendhomme
+  affiliation: Université catholique de Louvain, Belgium
+  start: 1997-05
+  end: 1997-06
+- name: Stéphanie Ferneeuw
+  affiliation: Université catholique de Louvain, Belgium
+  start: 1997-05
+  end: 1997-06
+- name: Marino Gran
+  affiliation: Université catholique de Louvain, Belgium
+  start: 1997-05
+  end: 1997-06
+- name: Ivan Le Creurer
+  affiliation: Université catholique de Louvain, Belgium
+  start: 1997-05
+  end: 1997-06
+- name: Carmen Quinteiro
+  affiliation: Université catholique de Louvain, Belgium
+  start: 1997-05
+  end: 1997-06
+- name: George Janelidze
+  affiliation: Mathematical Institute of the Georgian Academy of Sciences, Tbilisi, Georgia
+  start: 1997-11
+  end: 1998-04
+- name: Robin Cockett
+  affiliation: University of Calgary, Canada
+  start: 1998-04
+  end: 1998-07
+- name: André Joyal
+  affiliation: Université du Québec à Montréal, Canada
+  start: 1998-06
+  end: 1999-06
+- name: Karl-Georg Schlesinger
+  affiliation: Erwin Schrödinger International Institute for Mathematical Physics, Vienna, Austria
+  start: 1998-07
+  end: 1998-07
+- name: Claudio Hermida
+  affiliation: McGill University, Canada
+  start: 1998-08
+  end: 1998-10
+- name: Paul Taylor
+  affiliation: Queen Mary and Westfield College, University of London, UK
+  start: 1998-08
+  end: 1998-09
+- name: Hongde Hu
+  affiliation: University of Pennsylvania, USA
+  start: 1998-08
+  end: 1998-08
+- name: Francisco Marmolejo
+  affiliation: Universidad Nacional Autónoma de México, Mexico
+  start: 1998-08
+  end: 1998-08
+- name: Diming Lu
+  affiliation: Hangzhou University, China
+  start: 1998-08
+  end: 1999-01
+- name: Enrico Vitale
+  affiliation: Université catholique de Louvain, Belgium
+  start: 1998-09
+  end: 1998-11
+- name: Michael Roy
+  affiliation: University of Glasgow, UK
+  start: 1998-12
+  end: 1999-09
+- name: Luigi Santocanale
+  affiliation: Université du Québec à Montréal, Canada
+  start: 1999-03
+  end: 1999-06
+- name: Julien Bichon
+  affiliation: Université Montpellier II, France
+  start: 1999-03
+  end: 1999-04
+- name: Christian Kassel
+  affiliation: Université Louis Pasteur, Strasbourg, France
+  start: 1999-11
+  end: 1999-12
+- name: Jack Duskin
+  affiliation: SUNY at Buffalo, USA
+  start: 2000
+  end: 2000-06
+- name: Bodo Pareigis
+  affiliation: University of Munich, Germany
+  start: 2000-03
+  end: 2000-03
+- name: James Dolan
+  affiliation: University of California, Riverside, USA
+  start: 2000-07
+  end: 2001-04
+- name: Bachuki Mesablishvili
+  affiliation: Georgian Academy of Sciences, Georgia
+  start: 2000-08
+  end: 2001-01
+- name: Heinrich Kleisli
+  affiliation: Université de Fribourg, Switzerland
+  start: 2000-10
+  end: 2001-04
+- name: Robert Rosebrugh
+  affiliation: Mount Allison University, Canada
+  start: 2001-05
+  end: 2001-06
+- name: Marta Bunge
+  affiliation: McGill University, Canada
+  start: 2001-06
+  end: 2001-12
+- name: George Janelidze
+  affiliation: Universidade de Aveiro, Portugal
+  start: 2001-11
+  end: 2002-03
+- name: Dusko Pavlovic
+  affiliation: Kestrel Institute, Palo Alto, USA
+  start: 2001-12
+  end: 2001-12
+- name: Aurelio Carboni
+  affiliation: Università degli Studi dell'Insubria, Como, Italy
+  start: 2001-12
+  end: 2002-01
+- name: Kostas Tourlas
+  affiliation: University of Edinburgh, UK
+  start: 2002-01
+  end: 2002-01
+- name: Anne Heyworth
+  affiliation: University of Leicester, UK
+  start: 2002-02
+  end: 2002-02
+- name: Robert Rosebrugh
+  affiliation: Mount Allison University, Canada
+  start: 2002-03
+  end: 2002-03
+- name: Jürgen Koslowski
+  affiliation: Technische Universität Braunschweig, Germany
+  start: 2002-03
+  end: 2002-03
+- name: Yefim Katsov
+  affiliation: Hanover College, USA
+  start: 2002-04
+  end: 2002-04
+- name: Eric Goubault
+  affiliation: Commissariat à l'Énergie Atomique, Saclay, France
+  start: 2002-12
+  end: 2002-12
+- name: Shahn Majid
+  affiliation: Queen Mary, University of London, UK
+  start: 2002-12
+  end: 2002-12
+- name: John Baez
+  affiliation: University of California, Riverside, USA
+  start: 2003-01
+  end: 2003-03
+- name: Isar Stubbe
+  affiliation: Université catholique de Louvain, Belgium
+  start: 2003-01
+  end: 2003-01
+- name: Glynn Winskel
+  affiliation: University of Cambridge, UK
+  start: 2007-01
+  end: 2007-01
+- name: Clemens Berger
+  affiliation: Université de Nice-Sophia Antipolis, France
+  start: 2007-02
+  end: 2007-02
+- name: Dorette Pronk
+  affiliation: Dalhousie University, Canada
+  start: 2007-07
+  end: 2007-07
+- name: Robert Rosebrugh
+  affiliation: Mount Allison University, Canada
+  start: 2007-08
+  end: 2007-08
+- name: Jiří Rosický
+  affiliation: Masaryk University, Czech Republic
+  start: 2007-11
+  end: 2007-11
+- name: Richard Wood
+  affiliation: Dalhousie University, Canada
+  start: 2008-01
+  end: 2008-02
+- name: Isar Stubbe
+  affiliation: University of Antwerp, Belgium
+  start: 2008-02
+  end: 2008-03
+- name: Boris Chorny
+  affiliation: Australian National University
+  start: 2008-03
+  end: 2008-03
+- name: Peter Johnstone
+  affiliation: University of Cambridge, UK
+  start: 2008-04
+  end: 2008-04
+- name: Michael Shulman
+  affiliation: University of Chicago, USA
+  start: 2008-05
+  end: 2008-05
+- name: Ezra Getzler
+  affiliation: Northwestern University, USA
+  start: 2008-07
+  end: 2008-07
+- name: Mark Weber
+  affiliation: Université Paris VII, France
+  start: 2008-07
+  end: 2008-09
+- name: Denis-Charles Cisinski
+  affiliation: Université Paris XIII, France
+  start: 2008-09
+  end: 2008-09
+- name: Martin Markl
+  affiliation: Institute of Mathematics of the Czech Academy of Sciences
+  start: 2008-11
+  end: 2008-12
+- name: Alain Bruguières
+  affiliation: Université Montpellier II, France
+  start: 2008-11
+  end: 2008-12
+- name: Alexis Virelizier
+  affiliation: Université Montpellier II, France
+  start: 2008-11
+  end: 2008-12
+- name: Mark Weber
+  affiliation: Université Paris VII, France
+  start: 2009
+  end: 2009
+- name: Clemens Berger
+  affiliation: Université de Nice-Sophia Antipolis, France
+  start: 2009-02
+  end: 2009-02
+- name: Robert Rosebrugh
+  affiliation: Mount Allison University, Canada
+  start: 2009-02
+  end: 2009-03
+- name: Stefano Kasangian  # undated; listed between visits of Feb–Mar and Oct 2009
+  affiliation: Università degli Studi di Milano, Italy
+  start: 2009
+  end: 2009
+- name: Richard Garner
+  affiliation: University of Cambridge, UK
+  start: 2009-10
+  end: 2010-02
+- name: Emily Riehl
+  affiliation: University of Chicago, USA
+  start: 2009-10
+  end: 2010-02
+- name: Gabriella Böhm
+  affiliation: Research Institute for Particle and Nuclear Physics, Budapest, Hungary
+  start: 2010-01
+  end: 2010-02
+- name: Marcelo Aguiar
+  affiliation: Texas A&M University, USA
+  start: 2010-02
+  end: 2010-02
+- name: Robert Rosebrugh
+  affiliation: Mount Allison University, Canada
+  start: 2010-08
+  end: 2010-08
+- name: Martin Markl
+  affiliation: Institute of Mathematics of the Czech Academy of Sciences
+  start: 2010-11
+  end: 2010-12
+- name: Clemens Berger
+  affiliation: Université de Nice-Sophia Antipolis, France
+  start: 2011-05
+  end: 2011-05
+- name: Denis-Charles Cisinski
+  affiliation: Université Paris XIII, France
+  start: 2011-05
+  end: 2011-06
+- name: Jeff Egger
+  affiliation: Dalhousie University, Canada
+  start: 2011-05
+  end: 2011-06
+- name: David Blanc
+  affiliation: University of Haifa, Israel
+  start: 2011-07
+  end: 2011-08
+- name: Emily Riehl
+  affiliation: Johns Hopkins University, USA
+  start: 2011-08
+  end: 2011-08
+- name: Ezra Getzler
+  affiliation: Northwestern University, USA
+  start: 2011-08
+  end: 2011-08
+- name: Robert Rosebrugh
+  affiliation: Mount Allison University, Canada
+  start: 2011-08
+  end: 2011-08
+- name: John Iskra
+  affiliation: Emory & Henry College, USA
+  start: 2011-08
+  end: 2011-09
+- name: John Huerta
+  affiliation: Australian National University
+  start: 2011-10
+  end: 2011-10
+- name: David Roberts
+  affiliation: University of Adelaide
+  start: 2011-10
+  end: 2011-10
+- name: Daniel Schäppi
+  affiliation: University of Chicago, USA
+  start: 2012-01
+  end: 2012-06
+- name: John Baez
+  affiliation: University of California, Riverside, USA, and Centre for Quantum Technologies, Singapore
+  start: 2012-02
+  end: 2012-02
+- name: Ezra Getzler
+  affiliation: Northwestern University, USA
+  start: 2012-08
+  end: 2012-08
+- name: Nick Rozenblyum
+  affiliation: Northwestern University, USA
+  start: 2012-10
+  end: 2012-10
+- name: Alexei Davydov
+  affiliation: Ohio University, USA
+  start: 2012-12
+  end: 2013-01
+- name: Prakash Panangaden
+  affiliation: McGill University, Canada
+  start: 2013-02
+  end: 2013-02
+- name: Samson Abramsky
+  affiliation: University of Oxford, UK
+  start: 2013-04
+  end: 2013-04
+- name: Jamie Vicary
+  affiliation: University of Oxford, UK
+  start: 2013-04
+  end: 2013-04
+- name: John Bourke
+  affiliation: Masaryk University, Czech Republic
+  start: 2013-07
+  end: 2013-08
+- name: Benjamin Alarcón Heredia
+  affiliation: Universidad de Granada, Spain
+  start: 2013-07
+  end: 2013-09
+- name: Thomas Athorne
+  affiliation: University of Sheffield, UK
+  start: 2013-07
+  end: 2013-08
+- name: Gabriella Böhm
+  affiliation: Wigner Research Centre for Physics, Budapest, Hungary
+  start: 2013-11
+  end: 2013-12
+- name: Martin Markl
+  affiliation: Institute of Mathematics of the Czech Academy of Sciences
+  start: 2013-11
+  end: 2013-12
+- name: Alexei Davydov
+  affiliation: Ohio University, USA
+  start: 2013-12
+  end: 2014-01
+- name: Ezra Getzler
+  affiliation: Northwestern University, USA
+  start: 2014-04
+  end: 2014-04
+- name: Clemens Berger
+  affiliation: Université de Nice-Sophia Antipolis, France
+  start: 2014-04
+  end: 2014-05
+- name: David Jordan
+  affiliation: University of Edinburgh, UK
+  start: 2014-06
+  end: 2014-06
+- name: David White
+  affiliation: Denison University, USA
+  start: 2014-07
+  end: 2014-08
+- name: Jonas Frey
+  affiliation: University of Cambridge, UK
+  start: 2014-10
+  end: 2014-11
+- name: Tom Hirschowitz
+  affiliation: Université Savoie Mont Blanc, France
+  start: 2014-11
+  end: 2014-12
+- name: Paul Slevin
+  affiliation: University of Glasgow, UK
+  start: 2014-12
+  end: 2014-12
+- name: Joachim Kock
+  affiliation: Universitat Autònoma de Barcelona, Spain
+  start: 2015-02
+  end: 2015-03
+- name: Paul Slevin
+  affiliation: University of Glasgow, UK
+  start: 2015-03
+  end: 2015-04
+- name: Roald Koudenburg
+  affiliation: University of Sheffield, UK
+  start: 2015-09
+  end: 2015-11
+- name: Lilith Mattei
+  affiliation: EPFL, Switzerland
+  start: 2015-09
+  end: 2016-01
+- name: Pierre-Louis Curien
+  affiliation: Université Paris VII, France
+  start: 2016-06
+  end: 2016-07
+- name: John Power
+  affiliation: University of Bath, UK
+  start: 2016-07
+  end: 2016-08
+- name: David White
+  affiliation: Denison University, USA
+  start: 2016-12
+  end: 2017-01
+- name: Emily Riehl
+  affiliation: Johns Hopkins University, USA
+  start: 2017-01
+  end: 2017-07
+- name: Jun Yoshida
+  affiliation: University of Tokyo, Japan
+  start: 2017-05
+  end: 2017-06
+- name: Eugenia Cheng
+  affiliation: School of the Art Institute of Chicago, USA
+  start: 2017-08
+  end: 2017-08
+- name: Scott Balchin
+  affiliation: University of Leicester, UK
+  start: 2017-09
+  end: 2017-09
+- name: Peter Johnstone
+  affiliation: University of Cambridge, UK
+  start: 2017-10
+  end: 2017-12
+- name: Robert Rosebrugh
+  affiliation: Mount Allison University, Canada
+  start: 2017-10
+  end: 2017-11
+- name: Karol Szumiło
+  affiliation: University of Western Ontario, Canada
+  start: 2017-11
+  end: 2017-12
+- name: Martin Markl
+  affiliation: Institute of Mathematics of the Czech Academy of Sciences
+  start: 2017-11
+  end: 2017-12
+- name: Gabriel C. Drummond-Cole
+  affiliation: Center for Geometry and Physics, IBS, South Korea
+  start: 2017-12
+  end: 2017-12
+- name: Emily Riehl
+  affiliation: Johns Hopkins University, USA
+  start: 2018-01
+  end: 2018-01
+- name: David White
+  affiliation: Denison University, USA
+  start: 2018-04
+  end: 2018-05
+- name: Edouard Balzin
+  start: 2019-08
+  end: 2019-08
+- name: Christina Vasilakopoulou
+  start: 2020-02
+  end: 2020-02
+- name: Michael Batanin  # month unknown
+  start: 2022
+  end: 2022
+- name: Richard Blute
+  affiliation: University of Ottawa, Canada
+  start: 2024-03
+  end: 2024-03
+- name: Nick Hu
+  start: 2024-07
+  end: 2024-07
+- name: Joanna Ko
+  start: 2024-07
+  end: 2024-07
+- name: Ulrich Krähmer
+  affiliation: TU Dresden, Germany
+  start: 2024-08
+  end: 2024-08
+- name: Christoph Schweigert
+  affiliation: University of Hamburg, Germany
+  start: 2024-11
+  end: 2024-11
+- name: Rose Kudzman-Blais
+  affiliation: University of Ottawa, Canada
+  start: 2024-11
+  end: 2024-11
+- name: Geoff Vooys
+  affiliation: University of Calgary, Canada
+  start: 2024-11
+  end: 2024-11
+- name: Matt di Meglio
+  affiliation: University of Edinburgh, UK
+  start: 2024-12
+  end: 2025-02
+- name: Nathanael Arkor
+  start: 2025-01
+  end: 2025-02
+- name: Jonathan Weinberger
+  start: 2025-01
+  end: 2025-01
+- name: Chiara Sava
+  affiliation: Charles University, Prague, Czech Republic
+  start: 2025-01
+  end: 2025-04
+- name: Willi Troiani
+  start: 2025-04
+  end: 2025-04
+- name: Alyssa Renata  # end unknown
+  start: 2025-07
+  end: 2025-07
+- name: Sacha Ikonicoff
+  start: 2025-07
+  end: 2025-08
+- name: Cole Comfort
+  affiliation: Inria, Paris, France
+  start: 2025-09
+  end: 2025-09
+- name: Philip Hackney
+  start: 2025-09
+  end: 2025-09
+- name: Leonardo Maltoni
+  start: 2025-10
+  end: 2025-10
+- name: Tarmo Uustalu
+  affiliation: Reykjavik University, Iceland
+  start: 2025-11
+  end: 2025-11
+- name: Adrian Doña Mateo
+  affiliation: University of Edinburgh, UK
+  start: 2025-11
+  end: 2025-11
+- name: James Hefford
+  start: 2025-11
+  end: 2025-12
+- name: Jana Nickel
+  affiliation: University of Hamburg, Germany
+  start: 2026-01
+  end: 2026-02
+- name: Giacomo Tendas
+  start: 2026-02
+  end: 2026-02
+- name: Gabriele Lobbia
+  start: 2026-02
+  end: 2026-02
+- name: Yuki Maehara
+  start: 2026-02
+  end: 2026-02
+- name: Rob Cornish
+  start: 2026-03
+  end: 2026-03
+- name: Chad Nester
+  start: 2026-03
+  end: 2026-03
+- name: Shin-ya Katsumata
+  start: 2026-03
+  end: 2026-03
+- name: Jean-Baptiste Vienney
+  affiliation: University of Ottawa, Canada
+  start: 2026-03
+  end: 2026-04
+- name: Isaiah Hilsenrath
+  start: 2026-04
+  end: 2026-04
+- name: Robin Cockett
+  affiliation: University of Calgary, Canada
+  start: 2026-04
+  end: 2026-05
+- name: Ivan Schweiger
+  affiliation: University of Illinois Urbana-Champaign, USA
+  start: 2026-07
+  end: 2026-08
+- name: Aymeric Walch
+  affiliation: ISAE-Supaero, Toulouse, France
+  start: 2026-09
+  end: 2026-09
+- name: Rose Kudzman-Blais
+  affiliation: Kyoto University, Japan
+  start: 2026-10
+  end: 2026-10
+- name: Thea Li
+  affiliation: Université Paris-Saclay, France
+  start: 2026-10
+  end: 2026-10
+- name: Soichiro Fujii
+  start: 2026-12
+  end: 2026-12
+- name: Chris Heunen
+  affiliation: University of Edinburgh, UK
+  start: 2027-02
+  end: 2027-04

@@ -9,6 +9,7 @@
    { label: 'People', route: '/people' },
    { label: 'Projects', route: '/projects' },
    { label: 'Seminar', route: '/seminar' },
+   { label: 'News', route: '/news' },
  ];
 
  // route.id, unlike the URL, is unaffected by the relative base of prerendered pages

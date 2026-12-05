@@ -4,6 +4,7 @@
  const groups = [
    { heading: 'Current members', rows: data.current.map(person => ({ ...person, detail: person.title })) },
    { heading: 'Alumni', rows: data.alumni.map(person => ({ ...person, detail: person.years })) },
+   { heading: 'Visitors', rows: data.visitors.map(person => ({ ...person, detail: person.years })) },
  ];
 </script>
 
@@ -12,7 +13,7 @@
 </svelte:head>
 
 <div class="py-4">
-  Below are the current members of CoACT, and some of our alumni. Click on a name for a profile or homepage.
+  Below are the current members of CoACT, and some of our alumni and visitors. Click on a name for a profile or homepage.
 </div>
 
 {#each groups as group, i}

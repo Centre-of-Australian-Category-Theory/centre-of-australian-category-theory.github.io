@@ -16,8 +16,8 @@ import { base } from '$app/paths';
     really are, it is more useful to think about what we can do with them.
   </p>
   <p>
-    Category theory has a storied history in Sydney, starting in the early 1970s with the work of Max Kelly, Ross Street, and Brian Day.
-    The group was formally established as CoACT in 1999.
+    Category theory has a storied history in Sydney, starting in the early 1970s with the work of
+    Max Kelly, Ross Street, Bob Walters, and Brian Day. The group was formally established as CoACT in 1999.
   </p>
   <p>
     Alongside

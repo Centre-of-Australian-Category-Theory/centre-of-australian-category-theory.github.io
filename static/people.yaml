@@ -11,6 +11,9 @@ current:
   - name: Bregje Pauwels
     title: Lecturer
     url: https://researchers.mq.edu.au/en/persons/bregje-pauwels/
+  - name: Frank Valckenborgh
+    title: Senior Lecturer
+    url: https://researchers.mq.edu.au/en/persons/frank-valckenborgh/
   - name: Marcello Lanfranchi
     title: Research Fellow
     url: https://marcellolanfranchi.com/
@@ -269,7 +272,7 @@ alumni:
     end: 2026
     degrees: [Masters]
 
-  # The Sydney group before CoACT's founding in 1999, and its students and visitors.
+  # The Sydney group before CoACT's founding in 1999, and its students.
   - name: Max Kelly
     start: 1965
     end: 2007
@@ -292,10 +295,6 @@ alumni:
     degrees: [PhD]
     supervisors: [Max Kelly]
     note: University of Sydney
-  - name: Geun Bin Im
-    start: 1983
-    end: 1984
-    role: Visitor
 
   # Research fellows to 2015, from the centre's own records. Where a date was
   # missing, it is that of the fellow's first or last mail from an MQ address.
@@ -421,3 +420,7 @@ alumni:
     start: 2023-02
     end: 2024-08
     role: Research Fellow
+  - name: Younesse Kaddar
+    start: 2019-03
+    end: 2019-09
+    role: Research intern

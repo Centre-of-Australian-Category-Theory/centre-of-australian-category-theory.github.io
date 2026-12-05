@@ -13128,3 +13128,15 @@
     In order to deal with this question, one main approach is to try to construct charts formed by schemes. This should lead to giving the moduli space a structure of higher Artin stack. This program has been carried out in high generality but also at a high level of abstraction, by Toën-Vaquié, Pridham and others, for the moduli of perfect complexes over a scheme. In his thesis, Benzeghli gave a novel approach to the construction of the chart for the variety of complexes, using the classical Buchsbaum-Eisenbud scheme parametrizing differentials for framed complexes. Benzeghli proved the formal smoothness of the map from this scheme to the stack of perfect complexes.
 
     In this talk, we will see how to extend Benzeghli's methods to the case of dg-categories, by first constructing a parameter scheme that would be the analogue of the Buchsbaum-Eisenbud scheme, and then showing the formal smoothness of the map from here to the moduli stack.
+- id: 1943
+  title: Monads and Distributive Laws in Substructural Contexts
+  speaker: Soichiro Fujii
+  date: 2026-12-02T14:00:00.000+10
+  abstract: |-
+    We present a categorical theory of monads and distributive laws in substructural contexts. In the study of distributive laws, the roles of (the absence of) structural rules for variable contexts have been recognized; our theory formalizes these substructural situations using Tronin’s verbal categories W, in a uniform and presentation-independent manner. We introduce the classes of W-operadic monads (those defined via the structural rules in W) and of W-commutative monads (those invariant under the structural rules in W). We give a canonical construction of a distributive law ST → T S of monads on Set; it is applicable when S is W-operadic and T is W-commutative (under mild conditions). This accounts for many known and new distributive laws. (Joint work with Yun Chen Tsai, Yoav Montacute, and Ichiro Hasuo, presented at LICS 2026.)
+- id: 1944
+  title: MO, Myself & AI
+  speaker: Alexander Campbell
+  date: 2026-12-02T15:00:00.000+10
+  abstract: |-
+    I shall discuss some recent experiments in the new mathematics occasioned by Martin Brandenburg’s question on MathOverflow: “Is every finitely accessible category well-copowered?”

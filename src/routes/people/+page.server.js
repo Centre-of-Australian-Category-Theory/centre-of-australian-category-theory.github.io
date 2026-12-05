@@ -34,8 +34,8 @@ function spans(periods) {
   return merged;
 }
 
-// One row for each alum who is not a current member, listing the spans of their periods at CoACT.
-function alumniRows(periods, currentNames) {
+// One row for each person who is not a current member, listing the spans of their periods at CoACT.
+function pastRows(periods, currentNames) {
   const periodsByName = new Map();
   for (const period of periods.filter(period => !currentNames.has(period.name))) {
     periodsByName.set(period.name, [...(periodsByName.get(period.name) ?? []), period]);
@@ -53,10 +53,12 @@ function alumniRows(periods, currentNames) {
 
 export async function load() {
   const people = yaml.load(fs.readFileSync('static/people.yaml').toString());
+  const visits = yaml.load(fs.readFileSync('static/visitors.yaml').toString());
   const currentNames = new Set(people.current.map(person => person.name));
 
   return {
     current: people.current.toSorted((a, b) => surname(a).localeCompare(surname(b))),
-    alumni: alumniRows(people.alumni, currentNames),
+    alumni: pastRows(people.alumni, currentNames),
+    visitors: pastRows(visits, currentNames),
   };
 }
