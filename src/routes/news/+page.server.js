@@ -23,12 +23,21 @@ function dates({ start, end }) {
   return `${join(from.month, from.year)} – ${join(to.month, to.year)}`;
 }
 
+// "7 December 2026". A YAML date loads as a Date at UTC midnight, and a string parses to the same.
+const newsDate = date =>
+  new Date(date).toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+
 export async function load() {
+  // A news file holding only comments loads as undefined.
+  const news = yaml.load(fs.readFileSync('static/news.yaml').toString()) ?? [];
   const visits = yaml.load(fs.readFileSync('static/visitors.yaml').toString());
   const cutoff = new Date();
   cutoff.setMonth(cutoff.getMonth() - RECENT_MONTHS);
 
   return {
+    news: news
+      .toSorted((a, b) => new Date(b.date) - new Date(a.date))
+      .map(item => ({ title: item.title, image: item.image, date: newsDate(item.date), paragraphs: item.body.split(/\n\s*\n/) })),
     visits: visits
       .filter(visit => String(visit.end) >= monthKey(cutoff))
       .toSorted((a, b) => String(b.start).localeCompare(String(a.start)))

@@ -1,0 +1,26 @@
+# Freeform news items, shown newest first on the News page. Each item has
+#   date:  YYYY-MM-DD
+#   title: a one-line headline
+#   body:  paragraphs separated by blank lines; inline HTML such as <a href="...">...</a> is allowed
+#   image: optional, a path under static/ such as images/news/raynor.jpg, shown at the card's right edge
+#
+- date: 2026-12-07
+  title: B H Neumann Prize for Declan Zammit
+  image: images/news/declan.jpg
+  body: |-
+    Declan Zammit received an Honourable Mention in the 2026 <a
+    href="https://austms.org.au/award-and-grant/the-b-h-neumann-prize/">B
+    H Neumann Prize</a>, making his one of the six best
+    student talks at the AustMS 2026 conference among a field of over
+    130. Congratulations to Declan on this fine achievement!
+- date: 2026-12-02
+  title: Sophie Raynor named a Superstar of STEM 2027-28
+  image: images/news/sophie.jpg
+  body: |-
+    Congratulations to Sophie Raynor who is one of Science and
+    Technology Australia's <a
+    href="https://scienceandtechnologyaustralia.org.au/what-we-do/superstars-of-stem/meet-the-superstars-of-stem/">Superstars
+    of STEM</a> for 2027-28! Sophie will be one of the public faces of
+    mathematics in Australia, speaking in the
+    media, on stage and in schools as part of a program that
+    challenges assumptions about who does STEM.

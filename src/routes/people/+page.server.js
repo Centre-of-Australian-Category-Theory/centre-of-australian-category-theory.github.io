@@ -57,7 +57,13 @@ export async function load() {
   const currentNames = new Set(people.current.map(person => person.name));
 
   return {
-    current: people.current.toSorted((a, b) => surname(a).localeCompare(surname(b))),
+    // Staff keep their order in people.yaml.
+    staff: people.current
+      .filter(person => person.bio)
+      .map(person => ({ ...person, paragraphs: person.bio.split(/\n\s*\n/) })),
+    current: people.current
+      .filter(person => !person.bio)
+      .toSorted((a, b) => surname(a).localeCompare(surname(b))),
     alumni: pastRows(people.alumni, currentNames),
     visitors: pastRows(visits, currentNames),
   };

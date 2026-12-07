@@ -2,15 +2,44 @@ current:
   - name: Steve Lack
     title: Professor and Director
     url: https://researchers.mq.edu.au/en/persons/steve-lack/
+    bio: |-
+      Steve Lack studied at the University of Sydney and the University of Cambridge, including a year at the
+      École Normale Supérieure in Paris, and then held positions at the University of Sydney and the University of
+      Western Sydney before joining Macquarie in 2010. He is Professor of Mathematics and Director of CoACT. He works
+      in category theory, especially enriched and higher category theory, and received the Medal of the Australian
+      Mathematical Society for this work.
   - name: Richard Garner
     title: Associate Professor
     url: https://researchers.mq.edu.au/en/persons/richard-garner/
+    bio: |-
+      Richard Garner holds an MA and PhD from the University of Cambridge. After his PhD he held fellowships at
+      Uppsala University and St John's College, Cambridge, before joining CoACT in 2010 as an ARC Australian Research
+      Fellow; he was later an ARC Future Fellow from 2017 to 2021. He is now Associate Professor and Research Lead in
+      Mathematics. His research interests include not only category theory but its applications to logic, topology,
+      geometry and computer science. In 2023 he won a Macquarie Vice-Chancellor's Student-Nominated Award for
+      teaching.
   - name: JS Lemay
     title: Senior Lecturer
     url: https://sites.google.com/view/jspl-personal-webpage/
+    bio: |-
+      JS Lemay completed his DPhil in Computer Science at the
+      University of Oxford in 2021, and held an NSERC
+      Postdoctoral Fellowship at Mount Allison University and then a JSPS Postdoctoral Fellowship at the Research
+      Institute for Mathematical Sciences, Kyoto University. He was
+      appointed as an ARC DECRA Fellow and Senior Lecturer at
+      Macquarie in 2023. His
+      research is on differential and tangent categories, which give categorical foundations for differential
+      calculus, with applications to algebraic and differential geometry, linear logic, and automatic differentiation
+      and machine learning. He is the main moderator of the categories mailing list.
   - name: Bregje Pauwels
     title: Lecturer
     url: https://researchers.mq.edu.au/en/persons/bregje-pauwels/
+    bio: |-
+      Bregje Pauwels joined Macquarie University in 2023; before
+      that, she was a lecturer at the Sydney Mathematical Research Institute, a postdoctoral researcher at the
+      University of Sydney with Kevin Coulembier and Oded Yacobi, and a postdoctoral fellow at the Australian National
+      University with Amnon Neeman. She received her PhD from the University of California, Los Angeles in 2016, where
+      her mentor was Paul Balmer. She co-chairs the School's Equity, Diversity and Inclusion committee.
   - name: Frank Valckenborgh
     title: Senior Lecturer
     url: https://researchers.mq.edu.au/en/persons/frank-valckenborgh/
@@ -38,13 +67,43 @@ current:
   - name: Ross Street
     title: Emeritus Professor
     url: https://ross-street.github.io/
+    bio: |-
+      Ross Street did his undergraduate and postgraduate study at the University of Sydney, where he submitted his PhD
+      at the age of 22. He was a Postdoctoral Fellow at the University of Illinois and an Assistant Professor at Tulane
+      University in New Orleans, before joining Macquarie University, where he has continued as a dedicated mathematics
+      teacher and researcher. He is Emeritus Professor of Mathematics, Founding Director of CoACT, and a Fellow of the
+      Australian Academy of Science.
+
+      Ross Street is an international leader in category theory and has produced many
+      new concepts and deep facts. His research has carried him to many countries where he has collaborators. He was
+      awarded the Chaire de la Vallée Poussin 2011 by the Université catholique de Louvain, Belgium, and the 2012
+      George Szekeres Medal of the Australian Mathematical Society. For recreation Ross paddles a kayak, plays the
+      mandolin, and enjoys the Australian bush.
   - name: Michael Johnson
     title: Emeritus Professor
     url: https://researchers.mq.edu.au/en/persons/michael-johnson/
+    bio: |-
+      Michael Johnson is Emeritus Professor in the School of Computing at Macquarie University, where he was Professor
+      of Mathematics and Computer Science from 2002. His research applies category theory to computer science,
+      especially to information systems, data models and their interoperation. He was Head of the Department of
+      Computing (1997–2000), Associate Director of CoACT (1999–2015), Foundation Director of the Macquarie-DEC ICT
+      Innovations Centre (2002–2012), and Vice-President and Chair of the University's Academic Senate (2006–2008).
   - name: Dominic Verity
     title: Emeritus Professor
     url: https://dom-verity.github.io/
+    bio: |-
+      Dominic Verity started his computational career in the early 1980s as a software developer at Acorn Computers,
+      and then at the BBC World Service. He received his PhD in Pure Mathematics from the University of Cambridge in
+      1992, and from 1993 to 2000 worked in investment banking, latterly as Head of Equity Derivatives Trading for HSBC
+      Australia, before returning to academia at Macquarie, where he
+      is now Emeritus Professor.
 
+      His research is in homotopy theory and higher category theory, and their applications to programming languages. His most cited
+      paper, with André Joyal and Ross Street, introduced traced monoidal categories; he proved the Street–Roberts
+      conjecture on complicial sets; and with Emily Riehl he developed model-independent, synthetic approaches to
+      (∞,1)-category theory, set out in their book <i>Elements of ∞-Category Theory</i>, winner of a 2023 PROSE Award.
+      He has held visiting positions at Harvard, Johns Hopkins, the Max Planck Institute for Mathematics, MSRI and
+      Cambridge, and served four years as Chair of Macquarie's Academic Senate.
 alumni:
   - name: Mei Chee Shum
     start: 1987
