@@ -13140,3 +13140,17 @@
   date: 2026-12-02T15:00:00.000+10
   abstract: |-
     I shall discuss some recent experiments in the new mathematics occasioned by Martin Brandenburg’s question on MathOverflow: “Is every finitely accessible category well-copowered?”
+- id: 1945
+  title: A restriction category approach to partial stochastic maps
+  speaker: Areeb Shah Mohammed
+  date: 2026-12-09T14:00:00.000+10
+  abstract: |-
+    Markov categories, and more generally CD categories, are a categorical structure for probability that has seen much development in recent years. Many operations in probability theory involve constructions (limits, integrals, etc.) that may fail to be defined (or finite). Categorically, this suggests thinking of them as “partially defined stochastic maps”: not only having non-deterministic output, but also possibly only being defined on some subset of its domain. Partiality in a probabilistic context is often studied in terms of sub-stochastic maps. However, the notion of partiality there is much closer to there being a non-zero probability of the map not being defined, rather than there being a sub-object where it is undefined.
+
+    Restriction categories are a categorical framework for partial maps that has shown considerable utility. In this talk I will discuss a construction of a CD category that is additionally a restriction category from a suitable kind of Markov category. This construction turns out to preserve many properties of importance in categorical probability, and furthermore semantically captures the notion of there being a subspace of definition (rather than a probability). In addition, the operation of taking expectations can be modeled in terms of partial algebras. Furthermore, the notion of restriction limit has a natural application in defining infinite tensor products in this CD category. I will also discuss an approach to formalizing the relation between the two aforementioned CD categories (namely, the sub-stochastic map category and the restriction category) associated to a suitable Markov category in terms of lax adjunctions.
+- id: 1946
+  title: Monoidal and Markov categories of algebras and Kleisli maps
+  speaker: Rob Cornish
+  date: 2026-12-09T15:00:00.000+10
+  abstract: |-
+    Let T be a colax monoidal monad and P a lax monoidal monad on a monoidal category C. We show that there is a bijective correspondence between liftings of P to a lax monoidal monad on the Eilenberg-Moore category of T, extensions of T to a colax monoidal monad on the Kleisli category of P, and distributive laws of T over P that are compatible with the colax and lax structures, which we call mixed monoidal distributive laws. In this case, we obtain two canonical monoidal categories of "algebras and Kleisli maps", which are related by a fully faithful strict monoidal functor. We then extend these results to the setting where C is a Markov category. We show that the Markov structure of C in general does not lift to the Eilenberg-Moore category of T. However, given a colax symmetric monoidal monad T that transports copy maps in a certain sense, the T-algebras whose structure map is deterministic form a Markov category in a canonical way. Given a mixed monoidal distributive law of such a T over an affine lax symmetric monoidal monad P, we obtain two canonical Markov categories of deterministic algebras and Kleisli maps, which are related by a fully faithful strictly Markov functor. We illustrate these results with examples of categories of group actions and equivariant Markov kernels.
