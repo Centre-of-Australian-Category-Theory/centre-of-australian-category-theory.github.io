@@ -48,7 +48,7 @@ function pastRows(periods, currentNames) {
       spans: spans(own.map(period => ({ start: dateKey(period.start), end: dateKey(period.end) }))),
     }))
     .toSorted((a, b) => b.spans[0].start.localeCompare(a.spans[0].start))
-    .map(row => ({ name: row.name, url: row.url, years: row.spans.map(years).join(', ') }));
+    .map(row => ({ name: row.name, url: row.url, detail: row.spans.map(years).join(', ') }));
 }
 
 export async function load() {
@@ -61,9 +61,9 @@ export async function load() {
     staff: people.current
       .filter(person => person.bio)
       .map(person => ({ ...person, paragraphs: person.bio.split(/\n\s*\n/) })),
-    current: people.current
-      .filter(person => !person.bio)
-      .toSorted((a, b) => surname(a).localeCompare(surname(b))),
+    members: people.current
+      .toSorted((a, b) => surname(a).localeCompare(surname(b)))
+      .map(person => ({ name: person.name, url: person.url, detail: person.title })),
     alumni: pastRows(people.alumni, currentNames),
     visitors: pastRows(visits, currentNames),
   };
